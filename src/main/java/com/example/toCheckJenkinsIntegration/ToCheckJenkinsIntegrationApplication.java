@@ -12,6 +12,8 @@ public class ToCheckJenkinsIntegrationApplication {
 	    public String hello() {
 	        return "Hello from Spring Boot + Jenkins!";
 	    }
+	  
+	  
 
 	public static void main(String[] args) {
 		SpringApplication.run(ToCheckJenkinsIntegrationApplication.class, args);
